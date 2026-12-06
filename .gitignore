@@ -1,0 +1,10 @@
+target/
+dist/
+graphify-out/
+.wrangler/
+node_modules/
+.env
+web/public/downloads/
+web/public/index.html
+web/public/favicon.ico
+web/public/icono.png

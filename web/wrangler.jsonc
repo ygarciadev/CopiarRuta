@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "copiar-ruta",
+  "compatibility_date": "2026-11-13",
+  "observability": { "enabled": true },
+  "assets": { "directory": "public" },
+  "routes": [ { "pattern": "ruta.ivaluetool.com", "custom_domain": true } ]
+}
